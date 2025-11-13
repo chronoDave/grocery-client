@@ -1,0 +1,23 @@
+{
+  "name": "grocery-client",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chronoDave/grocery-client.git"
+  },
+  "license": "AGPL-v3.0",
+  "author": "Chronocide",
+  "scripts": {
+    "start": "node --experimental-strip-types --no-warnings scripts/build.ts -w",
+    "build": "node --experimental-strip-types --no-warnings scripts/build.ts"
+  },
+  "devDependencies": {
+    "@chronocide/eslint-config": "github:chronoDave/eslint-config",
+    "@types/node": "^24.10.1",
+    "esbuild": "^0.27.0",
+    "eslint": "^9.9.0",
+    "typescript": "^5.4.5"
+  }
+}
